@@ -2,53 +2,64 @@
 
 ## Overview
 
-This sample demonstrates how to add and customize legends in a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) using the Syncfusion Chart component. The project shows how chart legends can be displayed, positioned, aligned, and customized to improve chart readability and user interaction. It also illustrates legend-driven series highlighting and chart animation behavior, helping developers create more informative and interactive data visualizations in Blazor applications.
+This sample demonstrates how to add and customize the legends in a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component. The project shows how chart legends can be displayed, positioned, aligned, and customized to improve chart readability and user interaction. It also illustrates legend-driven series highlighting and chart animation behavior, helping developers create more informative and interactive data visualizations in Blazor applications.
 
-## Key Features
+## Features
 
-- Uses the Syncfusion Blazor Chart component to render chart data.
-- Configures chart legends through chart legend settings available in the chart configuration.
-- Demonstrates showing and hiding legends for chart series.
-- Shows how to position legends in different locations within the chart area.
-- Demonstrates legend alignment customization.
-- Includes legend icon customization for improved visual representation.
-- Illustrates series highlighting through legend interaction.
-- Demonstrates chart series animation together with legend functionality.
-- Uses sample data to render chart series and visualize category-based information.
+- **Chart legend support** - Demonstrates how to display legends for chart series to improve data interpretation.
+- **Series identification** - Helps users easily distinguish between multiple data series using descriptive legend entries.
+- **Custom legend configuration** - Shows how to customize legend appearance, position, and visibility within the chart.
+- **Enhanced data visualization** - Improves chart readability by providing clear visual references for plotted data.
+- **Interactive legend behavior** - Enables interaction with chart series through legend-based selection and visibility controls.
+- **Flexible legend placement** - Supports positioning legends at the top, bottom, left, or right side of the chart.
+- **Multi-series data representation** - Simplifies the analysis of charts containing multiple datasets by associating each series with a legend item.
+- **Improved user experience** - Makes charts easier to understand and navigate through intuitive visual cues.
+- **Syncfusion Chart integration** - Showcases legend configuration capabilities available in the Syncfusion Blazor Chart component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
-**Visual Studio 2026**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the project file `AddLegendChart.csproj`.
-3. Restore all NuGet packages.
-4. Build the project.
-5. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`AddLegendChart.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the folder that contains `AddLegendChart.csproj`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `AddLegendChart.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts. 
+Open the URL displayed in the terminal after the application starts. 
 
-## Support and Feedback
+## References
+
+**Documenation**: https://help.syncfusion.com/chart-sdk/blazor/charts/legend
+
+**Online example**: https://blazor.syncfusion.com/demos/chart/chart-legend-template?theme=fluent2
+
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- For feature documentation, see the Syncfusion Blazor Chart Legend documentation: https://help.syncfusion.com/chart-sdk/blazor/charts/legend
 
 ## License
 
